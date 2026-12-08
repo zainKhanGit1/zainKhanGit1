@@ -7,20 +7,51 @@
 <p align="center">
   <a href="https://wa.me/92XXXXXXXXXX"><img src="https://img.shields.io/badge/WhatsApp-Message%20Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
   <a href="mailto:your@email.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/zain-khan-450690241/"><img src="https://img.shields.io/badge/LinkedIn-Zain%20Khan-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
 ---
 
 ### Tech Stack
 
-| | |
-|---|---|
-| **Cloud** | AWS (EC2, VPC, S3, RDS, ALB, Auto Scaling, Route 53, IAM, CloudWatch) |
-| **IaC & Config** | Terraform · Ansible |
-| **Containers** | Docker · Kubernetes (Minikube) |
-| **CI/CD** | Jenkins · GitHub Actions · Webhooks |
-| **Monitoring** | Prometheus · Grafana · Node Exporter |
-| **Languages** | Python · Bash · JavaScript · TypeScript |
+<table>
+  <tr>
+    <td width="170"><b>Cloud</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=aws" height="40" /><br>
+      <sub>EC2 · VPC · S3 · RDS · ALB · Auto Scaling · Route 53 · IAM · CloudWatch</sub>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Infrastructure as Code</b></td>
+    <td><img src="https://skillicons.dev/icons?i=terraform,ansible" height="40" /></td>
+  </tr>
+  <tr>
+    <td><b>Containers</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=docker,kubernetes" height="40" /><br>
+      <sub>Docker · Kubernetes (Minikube)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td><b>CI/CD</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=jenkins,githubactions" height="40" /><br>
+      <sub>Jenkins · GitHub Actions · Webhooks</sub>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Monitoring</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=prometheus,grafana" height="40" /><br>
+      <sub>Prometheus · Grafana · Node Exporter</sub>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Languages & OS</b></td>
+    <td><img src="https://skillicons.dev/icons?i=py,bash,js,ts,linux" height="40" /></td>
+  </tr>
+</table>
 
 ### Featured Projects
 
