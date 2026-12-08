@@ -1,7 +1,7 @@
 <h1 align="center">Zain Khan</h1>
 <p align="center">
-  <b>AWS Cloud & DevOps Engineer</b><br>
-  CS graduate, FAST-NUCES · Building and automating cloud infrastructure
+  <b>AWS Cloud & DevOps Engineer | 1+ Year Professional Experience</b><br>
+  CS Graduate, FAST-NUCES · Building and automating cloud infrastructure
 </p>
 
 <p align="center">
@@ -11,6 +11,11 @@
 </p>
 
 ---
+Professional Experience
+
+1+ Year of Professional Experience as an AWS Cloud & DevOps Engineer
+
+Hands-on professional experience working with AWS cloud infrastructure, infrastructure automation, deployment pipelines, monitoring, and Linux server management.
 
 ### Tech Stack
 
