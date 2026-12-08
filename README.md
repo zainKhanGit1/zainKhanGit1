@@ -5,13 +5,13 @@
 </p>
 
 <p align="center">
-  <a href="https://zaink.store"><img src="https://img.shields.io/badge/Portfolio-zaink.store-0A66C2?style=for-the-badge" /></a>
-  <a href="https://www.linkedin.com/in/zain-khan-450690241/"><img src="https://img.shields.io/badge/LinkedIn-Zain%20Khan-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://wa.me/92XXXXXXXXXX"><img src="https://img.shields.io/badge/WhatsApp-Message%20Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+  <a href="mailto:your@email.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 ---
 
-###  Tech Stack
+### Tech Stack
 
 | | |
 |---|---|
@@ -22,7 +22,7 @@
 | **Monitoring** | Prometheus · Grafana · Node Exporter |
 | **Languages** | Python · Bash · JavaScript · TypeScript |
 
-###  Featured Projects
+### Featured Projects
 
 - **[AWS Server & App Monitoring](https://github.com/zainKhanGit1/aws-server-and-application-monitoring)**: Prometheus, Grafana & Node Exporter stack, automated with Terraform and Bash
 - **[AWS Infrastructure with Terraform](https://github.com/zainKhanGit1/AppInfraPipeline)**: VPC, public/private subnets, ALB, and RDS MySQL
@@ -30,6 +30,6 @@
 - **[Kubernetes Orchestration](https://github.com/zainKhanGit1/kubernetes-container-orchestration)**: Dockerized React app on Kubernetes (Deployments, ReplicaSets, NodePort)
 - **[Notes App CI/CD](https://github.com/zainKhanGit1/notes-app-cicd)**: Next.js + MongoDB app with Jenkins & GitHub Webhooks pipeline
 
-###  Currently Working Toward
+### Currently Working Toward
 
 `AWS Solutions Architect Associate (SAA-C03)` · `Certified Kubernetes Administrator (CKA)` · `DevSecOps`
