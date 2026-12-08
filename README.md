@@ -14,44 +14,13 @@
 
 ### Tech Stack
 
-<table>
-  <tr>
-    <td width="170"><b>Cloud</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=aws" height="40" /><br>
-      <sub>EC2 · VPC · S3 · RDS · ALB · Auto Scaling · Route 53 · IAM · CloudWatch</sub>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Infrastructure as Code</b></td>
-    <td><img src="https://skillicons.dev/icons?i=terraform,ansible" height="40" /></td>
-  </tr>
-  <tr>
-    <td><b>Containers</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=docker,kubernetes" height="40" /><br>
-      <sub>Docker · Kubernetes (Minikube)</sub>
-    </td>
-  </tr>
-  <tr>
-    <td><b>CI/CD</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=jenkins,githubactions" height="40" /><br>
-      <sub>Jenkins · GitHub Actions · Webhooks</sub>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Monitoring</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=prometheus,grafana" height="40" /><br>
-      <sub>Prometheus · Grafana · Node Exporter</sub>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Languages & OS</b></td>
-    <td><img src="https://skillicons.dev/icons?i=py,bash,js,ts,linux" height="40" /></td>
-  </tr>
-</table>
+- **Cloud:** AWS (EC2, VPC, S3, RDS, ALB, Auto Scaling, Route 53, IAM, CloudWatch)
+- **Infrastructure as Code:** Terraform, Ansible
+- **Containers:** Docker, Kubernetes (Minikube)
+- **CI/CD:** Jenkins, GitHub Actions, GitHub Webhooks
+- **Monitoring:** Prometheus, Grafana, Node Exporter
+- **Languages:** Python, Bash, JavaScript, TypeScript
+- **Operating Systems:** Linux, Ubuntu
 
 ### Featured Projects
 
